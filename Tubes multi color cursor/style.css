@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #050508;
+    overflow: hidden;
+    font-family: 'Segoe UI', sans-serif;
+    user-select: none;
+}
+
+#canvas-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 1;
+}
+
+/* Middle text overlay */
+.info-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    z-index: 10;
+    pointer-events: none; /* so that mouse tracking is not affected */
+}
+
+.info-text h1 {
+    font-size: 48px;
+    margin: 0;
+    letter-spacing: 6px;
+    font-weight: 800;
+}
+
+.info-text p {
+    font-size: 24px;
+    margin: 0;
+    letter-spacing: 4px;
+    color: #cccccc;
+}
